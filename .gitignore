@@ -1,0 +1,5 @@
+PowerModeMenu.app/
+MMIOShift.kext/
+mmioshift
+*.zip
+.DS_Store
